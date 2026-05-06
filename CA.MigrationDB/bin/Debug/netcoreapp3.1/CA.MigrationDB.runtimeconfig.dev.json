@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\Dayana\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Dayana\\.nuget\\packages"
+    ]
+  }
+}

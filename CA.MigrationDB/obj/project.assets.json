@@ -77,7 +77,7 @@
           }
         }
       },
-      "dbup-sqlserver/7.1.0": {
+      "dbup-sqlserver/7.2.0": {
         "type": "package",
         "dependencies": {
           "Microsoft.Data.SqlClient": "6.1.4",
@@ -1137,15 +1137,15 @@
         "lib/netstandard2.0/dbup-mysql.xml"
       ]
     },
-    "dbup-sqlserver/7.1.0": {
-      "sha512": "zj3y6amlViMsOH284qVX34OAj+LfIcwPUzegX0K/JLyE+8TEywMk6ircfK8tbwrS5UBUWQdO3YWMxVAh+ohxng==",
+    "dbup-sqlserver/7.2.0": {
+      "sha512": "1xhdu2ZoQEi2nNrirBfkkfn+AbHWQvy8CGilb+5dIjghFJrsMKFM17DiI5Nz+ofWg9N1lqz5WorujzuGvc/+fQ==",
       "type": "package",
-      "path": "dbup-sqlserver/7.1.0",
+      "path": "dbup-sqlserver/7.2.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "dbup-icon.png",
-        "dbup-sqlserver.7.1.0.nupkg.sha512",
+        "dbup-sqlserver.7.2.0.nupkg.sha512",
         "dbup-sqlserver.nuspec",
         "lib/netstandard2.0/dbup-sqlserver.dll",
         "lib/netstandard2.0/dbup-sqlserver.xml"
@@ -3031,7 +3031,7 @@
       "Microsoft.Extensions.Options.ConfigurationExtensions >= 10.0.7",
       "dbup-core >= 6.1.1",
       "dbup-mysql >= 6.1.0",
-      "dbup-sqlserver >= 6.1.1"
+      "dbup-sqlserver >= 7.2.0"
     ]
   },
   "packageFolders": {
@@ -3124,7 +3124,7 @@
           },
           "dbup-sqlserver": {
             "target": "Package",
-            "version": "[6.1.1, )"
+            "version": "[7.2.0, )"
           }
         },
         "imports": [
@@ -3146,17 +3146,5 @@
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.200\\RuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "CA.MigrationDB depende de dbup-sqlserver (>= 6.1.1), pero no se encontró dbup-sqlserver 6.1.1. Se resolvió una mejor coincidencia aproximada de dbup-sqlserver 7.1.0.",
-      "libraryId": "dbup-sqlserver",
-      "targetGraphs": [
-        ".NETCoreApp,Version=v3.1"
-      ]
-    }
-  ]
+  }
 }
